@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<title>FreshCut Barber Lounge | Barbería de lujo en Hyatt Place</title>
+<meta name="description" content="FreshCut: corte, barba con navaja, lavado, masaje y lounge con bar y videojuegos. Reserva tu cita por WhatsApp en segundos." />
+<meta name="theme-color" content="#0c0c0d" />
+<meta property="og:title" content="FreshCut Barber Lounge" />
+<meta property="og:description" content="Te dejamos luciendo como un millón. Reserva por WhatsApp." />
+<meta property="og:image" content="img/og.jpg" />
+<link rel="icon" href="img/icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Manrope:wght@400;500;700;800&display=swap" />
+<link rel="preload" as="image" href="img/hero.webp" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="intro" aria-hidden="true">
+  <img class="intro__logo" src="img/logo.webp" alt="" />
+  <span class="intro__line"></span>
+</div>
+
+<div class="pole-progress" aria-hidden="true"><span></span></div>
+
+<header class="nav">
+  <a class="nav__brand" href="#top" aria-label="FreshCut inicio"><img src="img/logo.webp" alt="FreshCut" width="60" height="85" /></a>
+  <nav class="nav__links" aria-label="Secciones">
+    <a href="#experiencia">Experiencia</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#regalo">Gift card</a>
+    <a href="#visitanos">Visítanos</a>
+  </nav>
+  <a class="btn btn--gold nav__cta" href="#reservar">Reservar</a>
+  <button class="nav__burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__media"><img src="img/hero.webp" srcset="img/hero-sm.webp 760w, img/hero.webp 1600w" sizes="(max-width: 900px) 100vw, 60vw" alt="Barbero de FreshCut con navaja junto al sillón capitoné" fetchpriority="high" /></div>
+    <div class="hero__copy">
+      <p class="kicker">Barber Lounge · Hyatt Place</p>
+      <h1 class="hero__title"><span class="split">Te dejamos</span> <span class="split">luciendo como</span> <span class="split gold">un millón.</span></h1>
+      <p class="hero__sub">Corte de precisión, barba con navaja y toalla caliente, lavado, masaje y un lounge con whisky y videojuegos mientras esperas.</p>
+      <div class="hero__actions">
+        <a class="btn btn--gold" href="#reservar">Reservar por WhatsApp</a>
+        <a class="btn btn--ghost" href="#experiencia">Ver la experiencia</a>
+      </div>
+      <p class="hero__hours"><b data-open-status>Abierto hoy</b> Lun a Sáb 10:00 a 8:30 PM · Dom 10:00 a 4:00 PM</p>
+    </div>
+    <a class="hero__scroll" href="#experiencia" aria-label="Bajar"><span></span></a>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee__track">
+    <span>Corte</span><i></i><span>Fade</span><i></i><span>Barba</span><i></i><span>Navaja</span><i></i><span>Lavado</span><i></i><span>Masaje</span><i></i><span>Lounge</span><i></i><span>Whisky</span><i></i><span>Gaming</span><i></i>
+    <span>Corte</span><i></i><span>Fade</span><i></i><span>Barba</span><i></i><span>Navaja</span><i></i><span>Lavado</span><i></i><span>Masaje</span><i></i><span>Lounge</span><i></i><span>Whisky</span><i></i><span>Gaming</span><i></i>
+  </div></div>
+
+  <!-- MANIFIESTO -->
+  <section class="manifesto">
+    <p class="manifesto__text reveal-words">No es solo un corte. Es una hora para ti: llegas, te sirven algo, te sientas en cuero negro y sales con el estilo que te mereces.</p>
+    <figure class="manifesto__img reveal-clip"><img src="img/clipper-sm.webp" alt="Máquina dorada cortando cabello" loading="lazy" /></figure>
+  </section>
+
+  <!-- EXPERIENCIA horizontal -->
+  <section class="exp" id="experiencia">
+    <div class="exp__sticky">
+      <div class="exp__head">
+        <h2>Todo pasa en<br />un solo lugar.</h2>
+        <p>Desliza y conoce cada rincón de FreshCut.</p>
+      </div>
+      <div class="exp__track">
+        <article class="panel"><img src="img/fade-sm.webp" alt="Fade con diseño en la sien" loading="lazy" /><div><h3>Fade y diseño</h3><p>Degradados limpios y líneas a mano alzada. Precisión de máquina, ojo de artista.</p></div></article>
+        <article class="panel"><img src="img/barba-sm.webp" alt="Perfilado de barba" loading="lazy" /><div><h3>Barba y navaja</h3><p>Toalla caliente, aceite y perfilado con navaja. Bordes que duran.</p></div></article>
+        <article class="panel"><img src="img/lavado-sm.webp" alt="Lavado de cabello con masaje" loading="lazy" /><div><h3>Lavado y masaje capilar</h3><p>Diez minutos de silencio, espuma y manos expertas.</p></div></article>
+        <article class="panel"><img src="img/spa-sm.webp" alt="Masaje relajante de espalda" loading="lazy" /><div><h3>Masaje relajante</h3><p>Una sala aparte para soltar la semana antes o después del corte.</p></div></article>
+        <article class="panel"><img src="img/bar-sm.webp" alt="Cliente con un vaso de whisky en la barra" loading="lazy" /><div><h3>La barra</h3><p>Whisky, tequila o una bebida fría mientras llega tu turno.</p></div></article>
+        <article class="panel"><img src="img/lounge-sm.webp" alt="Cliente en el lounge frente al espejo" loading="lazy" /><div><h3>Lounge</h3><p>Ambiente oscuro, buena música y espejos redondos. Aquí nadie tiene prisa.</p></div></article>
+        <article class="panel"><img src="img/gaming-sm.webp" alt="Cliente jugando videojuegos en un sofá de cuero" loading="lazy" /><div><h3>Zona gaming</h3><p>Consola y sofá de cuero. La espera se vuelve la mejor parte.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios">
+    <div class="services__intro">
+      <h2>El menú</h2>
+      <p>Elige uno o combina varios. Toca <b>Reservar</b> y lo dejamos listo en tu mensaje.</p>
+      <figure class="services__img reveal-clip"><img src="img/silla-sm.webp" alt="Mandil de cuero FreshCut con peine y tijera" loading="lazy" /></figure>
+    </div>
+    <ul class="menu" data-menu></ul>
+  </section>
+
+  <!-- GIFT CARD -->
+  <section class="gift" id="regalo">
+    <figure class="gift__img tilt"><img src="img/giftcard-sm.webp" alt="Gift card FreshCut azul con letras plateadas" loading="lazy" /></figure>
+    <div class="gift__copy">
+      <h2>Regala presencia.<br /><span class="gold">Regala estilo.</span></h2>
+      <p>La gift card FreshCut sirve para cualquier servicio o paquete. Pídela por WhatsApp y te la tenemos lista para entregar.</p>
+      <a class="btn btn--line" data-wa-gift href="#">Pedir una gift card</a>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="gallery" aria-label="Galería">
+    <h2 class="gallery__title">Así se vive<br />FreshCut</h2>
+    <figure class="g g1 reveal-clip"><img src="img/silla-sm.webp" alt="Sillón de barbero con mandil FreshCut" loading="lazy" /></figure>
+    <figure class="g g2 reveal-clip"><img src="img/mascota-sm.webp" alt="Barbero con un perrito en el sillón" loading="lazy" /></figure>
+    <figure class="g g3 reveal-clip"><img src="img/halloween-sm.webp" alt="Sesión especial de Halloween" loading="lazy" /></figure>
+    <figure class="g g4 reveal-clip"><img src="img/clipper-sm.webp" alt="Máquina dorada en acción" loading="lazy" /></figure>
+  </section>
+
+  <!-- RESERVA -->
+  <section class="book" id="reservar">
+    <div class="book__head">
+      <h2>Reserva en<br />cuatro toques.</h2>
+      <p>Al final se abre WhatsApp con tu cita escrita. Solo presionas enviar.</p>
+    </div>
+
+    <div class="book__card">
+      <ol class="steps" aria-label="Pasos">
+        <li class="is-active">Servicio</li><li>Barbero</li><li>Fecha y hora</li><li>Tus datos</li>
+      </ol>
+
+      <div class="step is-active" data-step="0">
+        <h3>¿Qué te hacemos hoy?</h3>
+        <div class="opts opts--svc" data-svc-list></div>
+      </div>
+
+      <div class="step" data-step="1">
+        <h3>¿Con quién?</h3>
+        <div class="opts" data-barber-list></div>
+      </div>
+
+      <div class="step" data-step="2">
+        <h3>Elige el día</h3>
+        <div class="days" data-days></div>
+        <h3 class="mt">y la hora</h3>
+        <div class="slots" data-slots></div>
+        <p class="hint" data-slot-hint></p>
+      </div>
+
+      <div class="step" data-step="3">
+        <h3>Tus datos</h3>
+        <form class="form" data-form novalidate>
+          <label>Nombre<input name="nombre" autocomplete="name" maxlength="40" required placeholder="Tu nombre" /></label>
+          <label>Teléfono<input name="tel" type="tel" inputmode="numeric" autocomplete="tel" maxlength="9" required placeholder="9999-9999" /></label>
+          <label class="full">Nota (opcional)<textarea name="nota" maxlength="140" rows="2" placeholder="Ej: quiero el mismo fade de la vez pasada"></textarea></label>
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        </form>
+        <div class="summary" data-summary></div>
+      </div>
+
+      <p class="error" data-error role="alert"></p>
+      <div class="book__bar">
+        <div class="book__total"><span>Total estimado</span><b data-total>L 0</b><small data-dur></small></div>
+        <button class="btn btn--ghost" data-prev type="button">Atrás</button>
+        <button class="btn btn--gold" data-next type="button">Siguiente</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISITANOS -->
+  <section class="visit" id="visitanos">
+    <figure class="visit__img"><img src="img/poster-sm.webp" alt="Afiche de FreshCut con horario" loading="lazy" /></figure>
+    <div class="visit__info">
+      <h2>Visítanos</h2>
+      <dl>
+        <dt>Dónde</dt><dd>Hyatt Place<br /><a href="https://www.google.com/maps/search/?api=1&amp;query=FreshCut%20Barber%20Hyatt%20Place%20Honduras" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a></dd>
+        <dt>Lunes a sábado</dt><dd>10:00 AM a 8:30 PM</dd>
+        <dt>Domingo</dt><dd>10:00 AM a 4:00 PM</dd>
+        <dt>WhatsApp</dt><dd><a data-wa-plain href="#">+504 9315-6140</a></dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <img src="img/logo.webp" alt="FreshCut" width="90" height="127" loading="lazy" />
+  <p>We'll make you look like a million bucks.</p>
+  <div class="footer__links">
+    <a href="https://www.instagram.com/freshcut.it/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://www.facebook.com/freshcut.it/" target="_blank" rel="noopener noreferrer">Facebook</a>
+    <a data-wa-plain href="#">WhatsApp</a>
+  </div>
+  <small>© <span data-year></span> FreshCut Barber Lounge</small>
+</footer>
+
+<a class="wa-float" data-wa-plain href="#" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3Z"/></svg>
+</a>
+
+<script src="app.js" defer></script>
+</body>
+</html>
